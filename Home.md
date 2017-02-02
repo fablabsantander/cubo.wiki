@@ -1,3 +1,4 @@
+
 # Cube machine
 
 
@@ -8,3 +9,5 @@ This project , still on process, wants to create a 500x500x500 mm³ , cubic shap
 - investigate low cost designs
 - share our knowledge
 - promote the co-creation among the FabLab Santander members
+
+[Galery](https://github.com/fablabsantander/cubo/wiki/Galery)
