@@ -1,0 +1,1 @@
+![](http://www.fablabsantander.org/files/maquinas/cubo/photos/20170127_140028.jpg)
