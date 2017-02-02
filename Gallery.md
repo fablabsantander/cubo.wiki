@@ -1,4 +1,4 @@
-x rail text:
+x rail test:
 ![xrail test](http://www.fablabsantander.org/files/maquinas/cubo/photos/20170127_140028.jpg)
 
 x rail with bearings:
