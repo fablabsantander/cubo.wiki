@@ -14,4 +14,4 @@ Stepper motor holder:
 ![Stepper motor holder](http://www.fablabsantander.org/files/maquinas/cubo/photos/IMG_20170201_203003.jpg)x 
 
 printing a hand:
-![xrail detail](http://www.fablabsantander.org/files/maquinas/cubo/photos/cubo_mano.jpg)
+![printing test](http://www.fablabsantander.org/files/maquinas/cubo/photos/cubo_mano.jpg)
