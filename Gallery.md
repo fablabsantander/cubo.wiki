@@ -13,5 +13,9 @@ x rail detail:
 Stepper motor holder:
 ![Stepper motor holder](http://www.fablabsantander.org/files/maquinas/cubo/photos/IMG_20170201_203003.jpg)
 
+Z system testing:
+![Z system testing](http://www.fablabsantander.org/files/maquinas/cubo/photos/z_system_test.jpg)
+
+
 printing a hand:
 ![printing test](http://www.fablabsantander.org/files/maquinas/cubo/photos/cubo_mano2.jpg)
