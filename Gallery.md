@@ -16,6 +16,11 @@ Stepper motor holder:
 Z system testing:
 ![Z system testing](http://www.fablabsantander.org/files/maquinas/cubo/photos/z_system_test.jpg)
 
+PLA coil holder (with bearing):
+![PLA coil holder](http://www.fablabsantander.org/files/maquinas/cubo/photos/PLA_coil_holder.jpg)
+
+PLA wire pulley:
+![PLA wire pulley](http://www.fablabsantander.org/files/maquinas/cubo/photos/pulley_for_PLA_wire.jpg)
 
 printing a hand:
 ![printing test](http://www.fablabsantander.org/files/maquinas/cubo/photos/cubo_mano2.jpg)
