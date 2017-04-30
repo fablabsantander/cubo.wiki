@@ -24,3 +24,7 @@ PLA wire pulley:
 
 printing a hand:
 ![printing test](http://www.fablabsantander.org/files/maquinas/cubo/photos/cubo_mano2.jpg)
+
+Final mount:
+![Final mount](http://www.fablabsantander.org/files/maquinas/cubo/photos/cubo_acabado.jpg)
+
